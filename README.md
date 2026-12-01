@@ -1,5 +1,5 @@
 # Customer Churn Analysis
-|![dashboard1](Output1.png) | ![dashboard2](Output2.png)|
+| ![dash1](Output1.png "Dashboard 1") | ![dash2](Output2.png "Dashboard 2") |
 
 **🚀 Quick Start**
 
