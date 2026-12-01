@@ -1,6 +1,6 @@
 # Customer Churn Analysis
-![Dashboard](Output1.png)
-![Dashboard](Output2.png)
+|![dashboard1](Output1.png) | ![dashboard2](Output2.png)|
+
 **🚀 Quick Start**
 
 **1 Install dependencies**
