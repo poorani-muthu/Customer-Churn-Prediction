@@ -1,5 +1,16 @@
 # Customer Churn Analysis
-| ![dash1](Output1.png "Dashboard 1") | ![dash2](Output2.png "Dashboard 2") |
+
+<table>
+  <tr>
+    <td>
+      <img src="Output1.png" width="400" alt="Dashboard 1">
+    </td>
+    <td>
+      <img src="Output2.png" width="400" alt="Dashboard 2">
+    </td>
+  </tr>
+</table>
+
 
 **🚀 Quick Start**
 
