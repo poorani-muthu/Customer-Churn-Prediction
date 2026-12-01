@@ -1,5 +1,6 @@
 # Customer Churn Analysis
 ![Dashboard](Output1.png)
+![Dashboard](Output2.png)
 **🚀 Quick Start**
 
 **1 Install dependencies**
@@ -147,7 +148,7 @@ Low Value / Churned: 523K accounts, $48K/mo (42.4%)
 *February 2026*
 
 ---
-![Dashboard](Output2.png)
+
 ## 🎉 Next Steps
 1. **Run now** → Instant retention roadmap
 2. **Adjust thresholds** → Optimize segments
